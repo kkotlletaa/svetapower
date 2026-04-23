@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Главная страница</title>
+    <meta name="description"
+          content="Главная страница"/>
+    <meta name="keywords" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:title" content="Главная страница" />
+    <meta property="og:description" content="" />
+    <meta property="og:image" content="https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/bfe5a60c-d6bf-4276-a8a9-4f8553f42ca4/bfe5a60c-d6bf-4276-a8a9-4f8553f42ca4-14737517.jpeg" />
+
+    <meta name="twitter:title" content="Главная страница" />
+    <meta name="twitter:description" content="" />
+    <meta name="twitter:image" content="https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/bfe5a60c-d6bf-4276-a8a9-4f8553f42ca4/bfe5a60c-d6bf-4276-a8a9-4f8553f42ca4-14737517.jpeg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+
+
+        <link rel="preconnect" href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net" />
+        <link rel="stylesheet" href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/styles-core.css" />
+        <!-- Стили карточек каталога (как в блоке advantages-blocks-type-5) -->
+        <link rel="stylesheet" href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/blocks/advantages-blocks-type-5.css" />
+        <link rel="apple-touch-icon" sizes="128x128" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27128%27%20height%3D%27128%27%3E%3Crect%20width%3D%27128%27%20height%3D%27128%27%20fill%3D%27%231f2a1f%27/%3E%3Ccircle%20cx%3D%2764%27%20cy%3D%2764%27%20r%3D%2738%27%20fill%3D%27%23ffffff%27/%3E%3Ctext%20x%3D%2764%27%20y%3D%2770%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2748%27%20fill%3D%27%231f2a1f%27%3ES%3C/text%3E%3C/svg%3E">
+        <link rel="shortcut icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27128%27%20height%3D%27128%27%3E%3Crect%20width%3D%27128%27%20height%3D%27128%27%20fill%3D%27%231f2a1f%27/%3E%3Ccircle%20cx%3D%2764%27%20cy%3D%2764%27%20r%3D%2738%27%20fill%3D%27%23ffffff%27/%3E%3Ctext%20x%3D%2764%27%20y%3D%2770%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%27%20font-size%3D%2748%27%20fill%3D%27%231f2a1f%27%3ES%3C/text%3E%3C/svg%3E">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family&#x3D;Ubuntu&amp;subset&#x3D;all&amp;display&#x3D;swap">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family&#x3D;Open+Sans&amp;subset&#x3D;all&amp;display&#x3D;swap">
+
+
+
+    <style>
+        .office-map-frame {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        /* Убираем дубликат кнопки "Узнать подробности" (оставляем только кнопку внутри nav) */
+        .sb-header-default__button_tablet-visible {
+            display: none !important;
+        }
+
+        /* ===== Добавленные интерактивные блоки (prefix: sp-) ===== */
+        @media (max-width: 700px) {
+            /* Переключение видимости меню по клику на бургер */
+            .sb-header-default__menu {
+                display: none !important;
+            }
+            .sb-header-default__menu.sp-menu-open {
+                display: block !important;
+            }
+
+            /* Мобильное бургер‑меню во всю ширину */
+            .sb-header-default__menu.sb-header-default__menu_solid {
+    padding: 16px 20px 24px !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    max-width: none !important;
+    background: #000000 !important;
+    z-index: 9999 !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+}
+
+            .sb-header-default__menu .sb-background {
+                display: none;
+            }
+
+            .sb-header-default__link-wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 14px;
+                margin: 0 0 18px;
+                padding: 0;
+                list-style: none;
+                align-items: stretch;
+            }
+
+            .sb-header-default__link {
+    color: #ffffff !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    padding: 14px 0 !important;
+    text-align: center;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sb-header-default__link:hover {
+    opacity: 0.85 !important;
+    transform: scale(1.02);
+}
+
+            .sb-header-default__link-item {
+                margin: 0 !important;
+            }
+
+            .sb-header-default__button {
+                width: 100%;
+                justify-content: center;
+                display: inline-flex;
+            }
+
+            .sb-header-default__menu .sb-header-default__button {
+                color: #ffffff !important;
+                opacity: 1 !important;
+                font-weight: 700 !important;
+                font-size: 16px !important;
+                line-height: 1.2 !important;
+                padding: 12px 14px !important;
+                box-sizing: border-box;
+            }
+
+            /* На случай, если библиотека снижает непрозрачность текста в меню */
+            .sb-header-default__menu * {
+                text-shadow: none !important;
+            }
+
+            /* При открытом меню блокируем прокрутку основного контента */
+            body.sp-menu-opened {
+                overflow: hidden;
+                touch-action: none;
+            }
+        }
+
+        /* ===== Слайдер отзывов ===== */
+        .sp-reviews {
+            padding: 28px 0 44px;
+            background: #f4f4f4;
+        }
+        .sp-reviews__inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .sp-reviews__top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .sp-reviews__title {
+            font-size: 28px;
+            font-weight: 700;
+        }
+        .sp-reviews__controls {
+            display: flex;
+            gap: 10px;
+        }
+        .sp-reviews__btn {
+            border: 1px solid rgba(0,0,0,0.12);
+            background: #fff;
+            color: #111;
+            border-radius: 10px;
+            padding: 8px 12px;
+            cursor: pointer;
+        }
+        .sp-reviews__btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        .sp-reviews__slide {
+            display: none;
+            background: #fff;
+            border: 1px solid rgba(0,0,0,0.08);
+            border-radius: 16px;
+            padding: 18px 16px;
+        }
+        .sp-reviews__slide.is-active {
+            display: block;
+        }
+        .sp-reviews__quote {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+        .sp-reviews__meta {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: rgba(0,0,0,0.65);
+            font-size: 14px;
+        }
+        .sp-reviews__dots {
+            margin-top: 14px;
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+        }
+        .sp-reviews__dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(0,0,0,0.2);
+            background: transparent;
+            cursor: pointer;
+        }
+        .sp-reviews__dot.is-active {
+            background: rgba(0,0,0,0.7);
+        }
+
+        /* ===== Модалка быстрого контакта ===== */
+        .sp-modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.45);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            padding: 18px;
+        }
+        .sp-modal-backdrop.is-open {
+            display: flex;
+        }
+        .sp-modal {
+            width: 100%;
+            max-width: 520px;
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 18px 60px rgba(0,0,0,0.25);
+        }
+        .sp-modal__header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+        }
+        .sp-modal__title {
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .sp-modal__close {
+            border: 0;
+            background: transparent;
+            font-size: 22px;
+            cursor: pointer;
+            line-height: 1;
+        }
+        .sp-modal__body {
+            padding: 16px;
+        }
+        .sp-form {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+        .sp-input, .sp-textarea {
+            width: 100%;
+            border: 1px solid rgba(0,0,0,0.16);
+            border-radius: 12px;
+            padding: 12px 12px;
+            font-size: 14px;
+            outline: none;
+        }
+        .sp-textarea {
+            resize: vertical;
+            min-height: 92px;
+        }
+        .sp-primary {
+            border: 0;
+            background: #1f2a1f;
+            color: #fff;
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .sp-success {
+            display: none;
+            padding: 12px;
+            background: rgba(31,42,31,0.08);
+            border: 1px solid rgba(31,42,31,0.18);
+            border-radius: 12px;
+            color: #1f2a1f;
+            font-weight: 600;
+        }
+        .sp-success.is-visible {
+            display: block;
+        }
+
+        /* ===== Карточка/выдвижная корзина ===== */
+        .sp-cart-fab {
+            position: fixed;
+            left: 18px;
+            right: auto;
+            bottom: 18px;
+            z-index: 9998;
+            border-radius: 999px;
+            border: 1px solid rgba(0,0,0,0.12);
+            background: #fff;
+            padding: 10px 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+        }
+        .sp-cart-fab__count {
+            min-width: 26px;
+            height: 22px;
+            border-radius: 999px;
+            background: #1f2a1f;
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 8px;
+        }
+        .sp-cart-drawer {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 420px;
+            max-width: calc(100vw - 20px);
+            height: 100vh;
+            background: #fff;
+            z-index: 9999;
+            transition: right 0.25s ease;
+            box-shadow: -18px 0 50px rgba(0,0,0,0.22);
+            display: flex;
+            flex-direction: column;
+        }
+        .sp-cart-drawer.is-open {
+            right: 0;
+        }
+        .sp-cart-drawer__header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+        }
+        .sp-cart-drawer__title {
+            font-size: 18px;
+            font-weight: 800;
+        }
+        .sp-cart-drawer__close {
+            border: 0;
+            background: transparent;
+            font-size: 22px;
+            cursor: pointer;
+        }
+        .sp-cart-drawer__items {
+            padding: 14px 16px;
+            overflow: auto;
+            flex: 1;
+        }
+        .sp-cart-empty {
+            color: rgba(0,0,0,0.6);
+            text-align: center;
+            padding: 28px 12px;
+            font-weight: 600;
+        }
+        .sp-cart-item {
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 14px;
+            padding: 12px 12px;
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .sp-cart-item__name {
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+        .sp-qty {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .sp-qty__btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            border: 1px solid rgba(0,0,0,0.12);
+            background: #fff;
+            cursor: pointer;
+            font-size: 18px;
+            line-height: 1;
+        }
+        .sp-qty__val {
+            min-width: 30px;
+            text-align: center;
+            font-weight: 800;
+        }
+        .sp-cart-item__right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .sp-cart-item__sum {
+            font-weight: 900;
+        }
+        .sp-cart-item__remove {
+            border: 0;
+            background: transparent;
+            color: rgba(0,0,0,0.55);
+            cursor: pointer;
+            text-decoration: underline;
+            padding: 0;
+            font-weight: 600;
+        }
+        .sp-cart-drawer__footer {
+            border-top: 1px solid rgba(0,0,0,0.08);
+            padding: 14px 16px;
+        }
+        .sp-cart-total {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            font-weight: 900;
+            margin-bottom: 12px;
+        }
+
+        /* FAB "обратная связь" */
+        .sp-feedback-fab {
+            position: fixed;
+            right: 18px;
+            /* поднимаем кнопку примерно на 10 мм (~40px) */
+            bottom: 85px;
+            z-index: 9998;
+            border-radius: 999px;
+            border: 1px solid rgba(0,0,0,0.12);
+            background: #fff;
+            padding: 10px 14px;
+            cursor: pointer;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+            font-weight: 800;
+        }
+       .sp-header-contact-btn {
+    margin: 0 !important;
+    white-space: nowrap !important;
+    order: -1 !important;
+    flex: none !important;
+    max-width: 120px;
+    text-align: center;
+    padding: 0 12px !important;
+    font-size: 14px !important;
+}
+
+        /* ===== Редизайн секции контактов ===== */
+        .sp-contacts-redesign {
+            position: relative;
+            z-index: 2;
+            padding: 40px 0 34px;
+            background: linear-gradient(180deg, #f8f4f1 0%, #f4f8f7 100%);
+        }
+        .sp-contacts-redesign .s-contacts-map-outside-type-1__container {
+            pointer-events: auto;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 16px;
+            align-items: stretch;
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 14px;
+            box-sizing: border-box;
+        }
+        @media (min-width: 901px) {
+            /* Сдвигаем блок формы/карты левее (не по центру) */
+            .sp-contacts-redesign .s-contacts-map-outside-type-1__container {
+                margin-left: 14px;
+                margin-right: auto;
+            }
+        }
+        .sp-contacts-redesign .s-contacts-map-outside-type-1__map {
+            display: none !important;
+        }
+        .sp-contacts-redesign__title-wrap {
+            width: 100%;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            text-align: left;
+            margin: 0 auto 10px;
+            max-width: 1320px;
+            padding: 0 14px;
+            box-sizing: border-box;
+        }
+        .sp-contacts-redesign__title {
+            margin: 0;
+            color: #2e3a34;
+            font-size: 28px;
+            font-weight: 800;
+            line-height: 1.1;
+            font-family: "Ubuntu", "Open Sans", Arial, sans-serif;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+        }
+        .sp-contact-form-card,
+        .sp-contact-map-card,
+        .sp-contact-card {
+            background: #fffdfb;
+            border: 1px solid #e6d9cf;
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: 0 8px 24px rgba(88, 66, 49, 0.09);
+            box-sizing: border-box;
+        }
+        .sp-contact-grid-right {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 22px;
+        }
+        .sp-contact-form-card h5,
+        .sp-contact-card h4,
+        .sp-contact-map-title {
+            margin: 0 0 8px;
+            color: #2f3b35;
+            font-size: 26px;
+            font-weight: 700;
+            line-height: 1.2;
+            font-family: "Ubuntu", "Open Sans", Arial, sans-serif;
+        }
+        .sp-contact-subtitle {
+            margin: 0 0 14px;
+            color: #5a5f5d;
+            font-size: 15px;
+            line-height: 1.25;
+            text-transform: uppercase;
+        }
+        .sp-contact-form {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        .sp-contact-form .sp-input,
+        .sp-contact-form .sp-textarea {
+            width: 100%;
+            border: 1px solid #d9cbc0;
+            border-radius: 10px;
+            background: #fff;
+            font-size: 16px;
+            padding: 10px 12px;
+            min-height: 52px;
+            box-sizing: border-box;
+            max-width: 100%;
+        }
+        .sp-contact-form .sp-textarea {
+            min-height: 96px;
+            resize: vertical;
+        }
+        .sp-contact-form .sp-primary {
+            justify-self: center;
+            min-width: 260px;
+            border: 1px solid #d8b9a3;
+            border-radius: 10px;
+            background: #e7cbb8;
+            color: #2c2a29;
+            font-size: 16px;
+            line-height: 1;
+            padding: 10px 18px;
+        }
+        .sp-contact-form__status {
+            display: none;
+            grid-column: 1 / -1;
+            padding: 10px 12px;
+            border-radius: 8px;
+            border: 1px solid #d2c2b5;
+            background: #f5efe9;
+            color: #3a3837;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .sp-contact-form__status.is-visible {
+            display: block;
+        }
+        .sp-contact-map-card {
+            display: grid;
+            grid-template-rows: 1fr;
+            min-height: 220px;
+        }
+        .sp-contact-map-title {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .sp-contact-map-frame {
+            width: 100%;
+            height: 100%;
+            border: 1px solid #dccdc1;
+            border-radius: 10px;
+        }
+        .sp-contact-card .sp-contact-meta {
+            margin: 0 0 12px;
+            color: #353635;
+            font-size: 16px;
+            line-height: 1.2;
+        }
+        .sp-contact-bonus {
+            margin: 0;
+            color: #54514e;
+            font-size: 16px;
+            line-height: 1.2;
+        }
+        .sp-shot-contacts .sp-cart-fab,
+        .sp-shot-contacts .sp-feedback-fab,
+        .sp-shot-contacts .sp-cart-drawer,
+        .sp-shot-contacts .sp-modal-backdrop {
+            display: none !important;
+        }
+        @media (max-width: 900px) {
+            .sp-contacts-redesign__title {
+                font-size: 34px;
+            }
+            .sp-contacts-redesign .s-contacts-map-outside-type-1__container {
+                grid-template-columns: 1fr;
+            }
+            .sp-contact-grid-right {
+                grid-template-rows: auto auto;
+            }
+            .sp-contact-form-card h5,
+            .sp-contact-card h4,
+            .sp-contact-map-title { font-size: 22px; }
+            .sp-contact-subtitle { font-size: 14px; }
+        }
+        /* Отключаем обрезку на body и header */
+body, .sb-header-default, .sb-header-default__wrapper {
+    overflow: visible !important;
+}
+
+/* Гарантируем, что меню не обрезается */
+.sb-header-default__menu {
+    overflow: visible !important;
+    clip: none !important;
+}
+    </style>
+</head>
+
+<body class="sb-body sb-body_with-footer  ubuntu__title open-sans-regular sb-content-size_m sb-buttons-border_round">
+<div class="site-wrapper" tabindex="0">
+                      <section data-type="main" id="lgfiefu" class="s-main-type-11 sb-block sb-block_fullscreen sb-text-white"><link
+                           id="main-type-11"
+                           rel="stylesheet"
+                           href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/blocks/main-type-11.css"
+                       /><div class="sb-background-image sb-background" style="background-image: url(https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/bfe5a60c-d6bf-4276-a8a9-4f8553f42ca4/bfe5a60c-d6bf-4276-a8a9-4f8553f42ca4-14737517.jpeg);"><div class="sb-background-overlay" style="opacity: 0.3"></div></div> <div class="sb-container s-main-type-11__container">
+                        <div class="s-main-type-11__navigation">
+                          <div class="sb-header-default sb-text-white">
+                            <div class="sb-container">
+                              <div class="sb-header-default__wrapper sb-header-default__wrapper_right-align-links">
+                                <div class="sb-header-default__burger sb-header-default__mark-links">
+                                  <span class="sb-header-default__burger-line"></span>
+                                </div>
+                                <nav class="sb-header-default__menu sb-header-default__menu_solid">
+                                  <div class="sb-background"></div>
+                                  <ul class="sb-header-default__link-wrapper">
+                                    <li class="sb-header-default__link-item sb-submenu-link">
+                                      <a href="#ntcdeoa"
+                                         class="sb-header-default__link sb-header-default__link_menu-color-inherit sb-font-p3">
+                                        Каталог
+                                      </a>
+                                    </li>
+                                    <li class="sb-header-default__link-item sb-submenu-link">
+                                      <a href="#jbybrdp"
+                                         class="sb-header-default__link sb-header-default__link_menu-color-inherit sb-font-p3">
+                                        Доставка и оплата
+                                      </a>
+                                    </li>
+                                    <li class="sb-header-default__link-item sb-submenu-link">
+                                      <a href="#ajpqkfe"
+                                         class="sb-header-default__link sb-header-default__link_menu-color-inherit sb-font-p3">
+                                        О нас
+                                      </a>
+                                    </li>
+                                    <li class="sb-header-default__link-item sb-submenu-link">
+                                      <a href="#rnatscu"
+                                         class="sb-header-default__link sb-header-default__link_menu-color-inherit sb-font-p3">
+                                        Контакты
+                                      </a>
+                                    </li>
+                                  </ul>
+                                  <a href="#jbybrdp"
+                                     class="sb-header-default__button sb-button-type_inherit-color sb-button-secondary sb-button-type_bordered"
+                                     style="border-color: rgba(255,255,255,0.56);">
+                                    Узнать подробности
+                                  </a>
+                                </nav>
+                                <a href="#jbybrdp"
+                                   class="sb-header-default__button sb-header-default__button_tablet-visible sb-button-secondary sb-button-type_bordered"
+                                   style="border-color: rgba(255,255,255,0.56);">
+                                  Узнать подробности
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="sb-row s-main-type-11__row sb-m-clear-bottom"><div class="sb-col_lg-6 sb-col_md-8 sb-col_sm-12 sb-col_xs-12 "><h2 class="sb-font-h2 sb-font-title sb-m-12-bottom" data-sb-animation="[&quot;fadeInDown&quot;,&quot;none&quot;,&quot;viewportEnter&quot;,2,1,false]">SVETA POWER</h2> <div class="sb-m-7-bottom sb-font-p3" data-sb-animation="[&quot;fadeInDown&quot;,&quot;none&quot;,&quot;viewportEnter&quot;,1.1,1,false]">PowerSveta — энергия стихий в ваших руках!<br><br>Наши пауэрбанки — это мощь молнии, заключенная в стильном корпусе. Всегда готовы зарядить ваши гаджеты, когда вы больше всего нуждаетесь в энергии.</div>  <div class="s-main-type-11__buttons sb-m-19-top-minus">   <a href="#ntcdeoa"   class="s-main-type-11__button sb-button-primary sb-m-19-top sb-button-scheme-dark" style="background-color: rgb(255,255,255);"    data-sb-animation="[&quot;light&quot;,&quot;none&quot;,&quot;viewportEnter&quot;,1,1,false]"  >   Перейти в каталог   </a>    </div>  </div></div></div></div> </section>                    <section data-type="advantages-blocks" id="jbybrdp" class="s-advantages-blocks-type-2 sb-text-dark sb-padding-top_s sb-padding-bottom_s"><link
+                           id="advantages-blocks-type-2"
+                           rel="stylesheet"
+                           href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/blocks/advantages-blocks-type-2.css"
+                       />  <div class="sb-background sb-background" style="background: #f4f4f4;"></div>  <div class="sb-container sb-m-clear-bottom">   <div class="s-advantages-blocks-type-2__list"><div class="sb-row-square">  <div class="s-advantages-blocks-type-2__col sb-col_sm-6 sb-col_xs-12  sb-col_lg-4 sb-col_md-4 "><div class="s-advantages-blocks-type-2__wrapper sb-m-clear-bottom ">   <div class="s-advantages-blocks-type-2__image sb-m-17-bottom"><div class="sb-image-square"> <img class="sb-image-crop sb-image-crop_loaded lazy" src="https://3ec19d26-ac1a-4d5d-9cb6-be09a594ab33.selstorage.ru/clihghi/jbybrdp/920da78b-21f1-4909-b92c-aab8da028e0d/920da78b-21f1-4909-b92c-aab8da028e0d-1371175.png" alt="Изображение"> </div></div>  <h5 class="sb-font-h5 sb-font-title sb-m-21-bottom">Доставка по России</h5> <div class="sb-font-p3">Доставим в любую точку России транспортной компанией </div></div></div>  <div class="s-advantages-blocks-type-2__col sb-col_sm-6 sb-col_xs-12  sb-col_lg-4 sb-col_md-4 "><div class="s-advantages-blocks-type-2__wrapper sb-m-clear-bottom ">   <div class="s-advantages-blocks-type-2__image sb-m-17-bottom"><div class="sb-image-square"> <img class="sb-image-crop sb-image-crop_loaded lazy" src="https://3ec19d26-ac1a-4d5d-9cb6-be09a594ab33.selstorage.ru/clihghi/jbybrdp/8c7878ab-185b-4c16-8b9a-535f69dda0cf/8c7878ab-185b-4c16-8b9a-535f69dda0cf-1371176.png" alt="Изображение"> </div></div>  <h5 class="sb-font-h5 sb-font-title sb-m-21-bottom">Удобная оплата</h5> <div class="sb-font-p3">Безопасные виды оплат и легкий возврат</div></div></div>  <div class="s-advantages-blocks-type-2__col sb-col_sm-6 sb-col_xs-12  sb-col_lg-4 sb-col_md-4 "><div class="s-advantages-blocks-type-2__wrapper sb-m-clear-bottom ">   <div class="s-advantages-blocks-type-2__image sb-m-17-bottom"><div class="sb-image-square"> <img class="sb-image-crop sb-image-crop_loaded lazy" src="https://3ec19d26-ac1a-4d5d-9cb6-be09a594ab33.selstorage.ru/clihghi/jbybrdp/c5b60048-d0f8-4973-8993-23362c9d1dce/c5b60048-d0f8-4973-8993-23362c9d1dce-1371177.png" alt="Изображение"> </div></div>  <h5 class="sb-font-h5 sb-font-title sb-m-21-bottom">Гарантия качества</h5> <div class="sb-font-p3">Уверены в качестве нашей мебели</div></div></div>  </div></div>  </div> </section>                        <div id="catalog-root" style="padding: 24px 20px; text-align:center; color: rgba(0,0,0,0.6); font-weight:700;">Загрузка каталога…</div>                <section data-type="history" id="ajpqkfe" class="s-history-type-1 sb-text-dark sb-padding-top_l sb-padding-bottom_l"><link
+                           id="history-type-1"
+                           rel="stylesheet"
+                           href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/blocks/history-type-1.css"
+                      /><div class=" sb-background" style="background: #f4f4f4;"></div><div class="sb-container sb-m-clear-bottom">   <div class="sb-row s-history-type-1__item sb-m-3-bottom sb-m-clear-bottom sb-m-clear-top   s-history-type-1__item_sort  ">  <div class="sb-col_sm-12 sb-col_xs-12 sb-hidden-desktop-min"><h3 class="s-history-type-1__title sb-align-left sb-font-h3 sb-font-title">О Магазине</h3></div>   <div class="sb-col_lg-5 sb-col_md-6 sb-col_sm-12 sb-col_xs-12 sb-m-7-bottom sb-m-3-top s-history-type-1__image-wrapper"><div class="sb-image-ratio-1x1 "  > <img class="sb-image-crop sb-image-crop_loaded lazy" src="https://3ec19d26-ac1a-4d5d-9cb6-be09a594ab33.selstorage.ru/clihghi/ajpqkfe/ed9f9b05-b6d3-4d3d-93da-553ca7337fb8/ed9f9b05-b6d3-4d3d-93da-553ca7337fb8-1373703.jpeg" alt="Изображение"> </div></div>   <div class="sb-col_sm-12 sb-col_xs-12  sb-col_lg-7 sb-col_md-6  "><div class="s-history-type-1__text sb-m-clear-bottom">  <h3 class="s-history-type-1__title sb-hidden-tablet sb-align-left sb-font-h3 sb-font-title sb-m-14-bottom">О Магазине</h3>   <div class="sb-m-clear-bottom"><h5 class="sb-align-left sb-font-h5 sb-font-title sb-m-21-bottom">PowerSveta — лидер в производстве и продаже пауэрбанков с 2018 года</h5> <div class="sb-text-opacity sb-font-p2">Мы больше, чем просто магазин — мы ваш надежный энергетический партнер. В современном ритме жизни разряженный гаджет — это не проблема, а вызов. И мы его принимаем!<br>Наша миссия — предоставлять стильные, надежные и мощные пауэрбанки, которые подарят вам свободу движения и уверенность в том, что ваши устройства всегда будут работать. Доверьтесь нам, и забудьте о поиске розетки!</div></div>  </div></div>  </div>  </div> </section>            <section data-type="contacts-map-outside" id="rnatscu" class="s-contacts-map-outside-type-1"><link
+                           id="contacts-map-outside-type-1"
+                           rel="stylesheet"
+                           href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/blocks/contacts-map-outside-type-1.css"
+                      />  <div class="sb-container s-contacts-map-outside-type-1__container pointer-events-none"><div class="sb-col_lg-6 sb-col_md-6 sb-col_sm-8 sb-col_xs-12 s-contacts-map-outside-type-1__content-wrapper"><div class="s-contacts-map-outside-type-1__content pointer-events-auto sb-m-clear-bottom"><h4 class="s-contacts-map-outside-type-1__title sb-font-h4 sb-font-title sb-m-18-bottom">Контакты</h4> <div class="s-contacts-map-outside-type-1__text sb-m-17-bottom sb-font-p2">8 800 800 80 80<br> hi@companyname.ru</div> <div class="s-contacts-map-outside-type-1__description sb-font-p2">г. Москва, ул. Красноказарменная 14,БЦ «Омега», офис 41</div></div></div></div>  <div class="s-contacts-map-outside-type-1__map"><iframe class="office-map-frame" src="https://yandex.ru/map-widget/v1/?ll=37.622504%2C55.753215&z=15&pt=37.622504,55.753215,pm2rdm" allowfullscreen loading="lazy"></iframe></div> </section>                 <section data-type="footer-customer" id="kpdlckz" class="s-footer-customer-type-5 sb-text-dark sb-padding-top_l sb-padding-bottom_l"><link
+                           id="footer-customer-type-5"
+                           rel="stylesheet"
+                           href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/blocks/footer-customer-type-5.css"
+                       /><div class=" sb-background" style="background: #fff;"></div><div class="sb-container"><div class="sb-row sb-m-clear-bottom">  <div class="s-footer-customer-type-5__logo-column sb-col_xs-12 sb-col_sm-12 sb-col_md-12 sb-m-clear-bottom   sb-col_lg-4  ">    <div class="sb-text-opacity sb-font-p3">PowerSveta 2015 — 2025 ©</div></div>   <div class="s-footer-customer-type-5__links sb-col_xs-12 sb-col_sm-12   sb-col_md-8 sb-col_lg-5  "><nav class="sb-row s-footer-customer-type-5__links-row"><ul class="sb-col_xs-12 sb-col_sm-5 sb-col_md-6 sb-col_lg-5">   <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Главная   </a>  </li>     <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Каталог   </a>  </li>     <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   О компании   </a>  </li>     <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Преимущества   </a>  </li>     <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Отзывы   </a>  </li>                </ul><ul class="sb-col_xs-12 sb-col_sm-5 sb-col_md-6 sb-col_lg-7">                  <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Блог   </a>  </li>     <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Акции   </a>  </li>     <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Оферта   </a>  </li>     <li class="s-footer-customer-type-5__link-wrapper">  <a href=""   class="s-footer-customer-type-5__link sb-font-p3"     >   Контакты   </a>  </li>    </ul></nav></div>   <div class="sb-col_xs-12 sb-col_sm-12  sb-col_md-4 sb-col_lg-3 "><div class="sb-font-p3"><b>8 (800) 800-31-31</b><br><br><b>Адрес</b><br>Москва, ул. Сущевский Вал, д.9<br><br>Бесплатная доставка по России от 3000 рублей</div></div>  </div></div> </section> </div>
+<template id="popups-stash">
+</template>
+<template id="popups-images-stash">
+</template>
+<script>
+    window.tbConfig={"inFrame":false,"enableLazyLoading":false,"enableJsLazyLoading":true,"enableDynamicGoods":true,"isPreviewMode":false,"posScriptUrl":"https://forma.tinkoff.ru/static/onlineScript.js","enableMessengerLazyLoading":false,"usePublicSitesOrdersApi":true,"hasPromocodes":false,"yandexMapsApiKey":"a9eba83c-b342-4dfe-ab11-2c7cbd6839cb","messengerLink":"","cartHash":"U2FsdGVkX1/PhL38TNkU45XBE9AKkOaFGv5ARuSNQP9uUqACGRVC0wgC4phoPMnQ92Bt2PAvhkMWzrmiITH3tkdE8ZN5eWN/uXTb38GoDBShasYfevBUPFNrlZGhz","staticPath":"https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881","enableUserAnimations":true};
+    window.tbConfig.isExported=false;window.tbConfig.exportedApiUrl=null;
+    window.tbConfig.apiUrl=!window.tbConfig.isExported ? '' : window.tbConfig.exportedApiUrl;
+    window.tbConfig.isModern='noModule'in HTMLScriptElement.prototype;
+    (function (){var n,o="chrome"in window,e="InstallTrigger"in window;function t(n){var o=document.createElement("script");return o.src="".concat(window.tbConfig.staticPath,"/js/").concat(n),window.tbConfig.isModern&&(o.type="module",o.src=o.src.replace(".js",".modern.js")),o.defer=!0,o}function d(n){var o=t(n);document.head.appendChild(o)}window.tbConfig.enableLazyLoading&&d("lazy-load.js"),"attachShadow"in Element.prototype||d("lit-polyfill-support.js"),d("webcomponents-loader.js"),o||e||d("smoothscroll.js"),n=t("front.js"),document.addEventListener("DOMContentLoaded",(function(){document.head.appendChild(n)}));})()
+</script>
+
+    <link rel="stylesheet" href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/size-m.css" />
+    <link rel="stylesheet" href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/popups.css" />
+    <link rel="stylesheet" href="https://660c827d-ce04-4b4c-80d1-1d6200e5d4c5.selcdn.net/tb/0.1.881/style/styles-helpers.css" />
+
+    <script>
+        (function () {
+            // Legacy (vanilla) cart is intentionally disabled:
+            // cart UI and state are now implemented in React in `react-app.js`.
+
+            function createOrGetReviews() {
+                var existing = document.getElementById('sp-reviews');
+                if (existing) return existing;
+
+                var historySection = document.querySelector('section[data-type="history"]');
+                if (!historySection) return null;
+
+                var reviews = [
+                    { name: 'Алена', city: 'Москва', quote: 'Заказали пауэрбанк — пришёл быстро, работает без нареканий. Спасибо!' },
+                    { name: 'Иван', city: 'Тверь', quote: 'Качество корпуса отличное, заряд держит хорошо. Рекомендую.' },
+                    { name: 'Мария', city: 'Казань', quote: 'Удобно, что есть быстрая зарядка. Покупкой довольны.' },
+                    { name: 'Олег', city: 'Санкт-Петербург', quote: 'Покупал в подарок — всё понравилось, спасибо за консультацию.' }
+                ];
+
+                var section = document.createElement('section');
+                section.setAttribute('data-type', 'reviews');
+                section.setAttribute('id', 'sp-reviews');
+                section.className = 'sp-reviews';
+
+                var slidesHtml = '';
+                for (var i = 0; i < reviews.length; i++) {
+                    var r = reviews[i];
+                    slidesHtml +=
+                        '<div class="sp-reviews__slide' + (i === 0 ? ' is-active' : '') + '" data-slide="' + i + '">' +
+                        '<div class="sp-reviews__quote">' + r.quote + '</div>' +
+                        '<div class="sp-reviews__meta">' +
+                        '<span>' + r.name + '</span><span>•</span><span>' + r.city + '</span>' +
+                        '</div>' +
+                        '</div>';
+                }
+
+                var dotsHtml = '';
+                for (var j = 0; j < reviews.length; j++) {
+                    dotsHtml += '<button class="sp-reviews__dot' + (j === 0 ? ' is-active' : '') + '" type="button" data-dot="' + j + '" aria-label="Отзыв ' + (j + 1) + '"></button>';
+                }
+
+                section.innerHTML =
+                    '<div class="sp-reviews__inner">' +
+                    '<div class="sp-reviews__top">' +
+                    '<div class="sp-reviews__title">Отзывы</div>' +
+                    '<div class="sp-reviews__controls">' +
+                    '<button class="sp-reviews__btn sp-reviews__prev" type="button" aria-label="Предыдущий отзыв">‹</button>' +
+                    '<button class="sp-reviews__btn sp-reviews__next" type="button" aria-label="Следующий отзыв">›</button>' +
+                    '</div>' +
+                    '</div>' +
+                    '<div class="sp-reviews__slides">' + slidesHtml + '</div>' +
+                    '<div class="sp-reviews__dots" role="tablist" aria-label="Переключатели отзывов">' + dotsHtml + '</div>' +
+                    '</div>';
+
+                historySection.parentNode.insertBefore(section, historySection);
+                return section;
+            }
+
+            function initReviewsSlider() {
+                var section = createOrGetReviews();
+                if (!section) return;
+
+                var slides = section.querySelectorAll('.sp-reviews__slide');
+                var dots = section.querySelectorAll('.sp-reviews__dot');
+                var prevBtn = section.querySelector('.sp-reviews__prev');
+                var nextBtn = section.querySelector('.sp-reviews__next');
+
+                if (!slides.length || !prevBtn || !nextBtn) return;
+
+                var index = 0;
+                function setIndex(nextIndex) {
+                    if (nextIndex < 0) nextIndex = slides.length - 1;
+                    if (nextIndex >= slides.length) nextIndex = 0;
+                    index = nextIndex;
+                    for (var i = 0; i < slides.length; i++) {
+                        slides[i].classList.toggle('is-active', i === index);
+                    }
+                    for (var d = 0; d < dots.length; d++) {
+                        dots[d].classList.toggle('is-active', d === index);
+                    }
+                }
+
+                prevBtn.addEventListener('click', function () { setIndex(index - 1); });
+                nextBtn.addEventListener('click', function () { setIndex(index + 1); });
+                for (var k = 0; k < dots.length; k++) {
+                    dots[k].addEventListener('click', function () {
+                        var dotIndex = parseInt(this.getAttribute('data-dot'), 10);
+                        if (!isNaN(dotIndex)) setIndex(dotIndex);
+                    });
+                }
+            }
+
+            function createModal() {
+                var existing = document.getElementById('sp-feedback-modal');
+                if (existing) return existing;
+
+                var backdrop = document.createElement('div');
+                backdrop.className = 'sp-modal-backdrop';
+                backdrop.id = 'sp-feedback-modal';
+                backdrop.setAttribute('aria-hidden', 'true');
+
+                backdrop.innerHTML =
+                    '<div class="sp-modal" role="dialog" aria-modal="true" aria-label="Быстрая связь">' +
+                    '<div class="sp-modal__header">' +
+                    '<div class="sp-modal__title">Быстрая связь</div>' +
+                    '<button class="sp-modal__close" type="button" aria-label="Закрыть">×</button>' +
+                    '</div>' +
+                    '<div class="sp-modal__body">' +
+                    '<form class="sp-form" id="sp-feedback-form">' +
+                    '<input class="sp-input" name="name" placeholder="Имя" type="text" required />' +
+                    '<input class="sp-input" name="email" placeholder="Электронная почта" type="email" required />' +
+                    '<input class="sp-input" name="phone" placeholder="Телефон" type="tel" inputmode="tel" required />' +
+                    '<textarea class="sp-textarea" name="message" placeholder="Сообщение" minlength="10" required></textarea>' +
+                    '<button class="sp-primary" type="submit">Отправить</button>' +
+                    '</form>' +
+                    '<div class="sp-success" id="sp-feedback-success-feedback">Спасибо! Мы скоро свяжемся с вами.</div>' +
+                    '<div class="sp-success" id="sp-feedback-success-cart">Мы скоро свяжемся с вами.</div>' +
+                    '</div>' +
+                    '</div>';
+
+                document.body.appendChild(backdrop);
+                return backdrop;
+            }
+
+            function initModal() {
+                var modal = createModal();
+                if (!modal) return null;
+
+                var closeBtn = modal.querySelector('.sp-modal__close');
+                var form = modal.querySelector('#sp-feedback-form');
+                var successFeedback = modal.querySelector('#sp-feedback-success-feedback');
+                var successCart = modal.querySelector('#sp-feedback-success-cart');
+                var draftKey = 'svetapower_feedback_draft_v1';
+
+                function safeJsonParse(raw) {
+                    try { return JSON.parse(raw); } catch (e) { return null; }
+                }
+
+                function readDraft() {
+                    try {
+                        var raw = sessionStorage.getItem(draftKey);
+                        if (!raw) return null;
+                        var parsed = safeJsonParse(raw);
+                        return parsed && typeof parsed === 'object' ? parsed : null;
+                    } catch (e) {
+                        return null;
+                    }
+                }
+
+                function writeDraft(next) {
+                    try {
+                        sessionStorage.setItem(draftKey, JSON.stringify(next || {}));
+                    } catch (e) {
+                        // ignore
+                    }
+                }
+
+                function clearDraft() {
+                    try { sessionStorage.removeItem(draftKey); } catch (e) {}
+                }
+
+                function collectDraftFromForm() {
+                    if (!form) return null;
+                    var name = form.querySelector('[name="name"]');
+                    var email = form.querySelector('[name="email"]');
+                    var phone = form.querySelector('[name="phone"]');
+                    var msg = form.querySelector('[name="message"]');
+                    return {
+                        name: name ? (name.value || '') : '',
+                        email: email ? (email.value || '') : '',
+                        phone: phone ? (phone.value || '') : '',
+                        message: msg ? (msg.value || '') : ''
+                    };
+                }
+
+                if (form) {
+                    form.addEventListener('input', function () {
+                        // Draft is only for feedback variant (not cart checkout)
+                        if (modal.dataset.variant === 'cart') return;
+                        var draft = collectDraftFromForm();
+                        if (!draft) return;
+                        writeDraft(draft);
+                    });
+                }
+
+                function open(presetMessage, variant) {
+                    var v = variant === 'cart' ? 'cart' : 'feedback';
+                    modal.dataset.variant = v;
+                    if (form) form.reset();
+                    modal.classList.add('is-open');
+                    modal.setAttribute('aria-hidden', 'false');
+                    if (successFeedback) successFeedback.classList.remove('is-visible');
+                    if (successCart) successCart.classList.remove('is-visible');
+
+                    var email = modal.querySelector('[name="email"]');
+                    var msg = modal.querySelector('[name="message"]');
+                    var nameInput = modal.querySelector('[name="name"]');
+                    var phoneInput = modal.querySelector('[name="phone"]');
+
+                    if (v === 'cart') {
+                        // Окно для корзины: только имя, телефон и список товаров
+                        if (email) {
+                            email.required = false;
+                            email.style.display = 'none';
+                        }
+                        if (msg) {
+                            msg.readOnly = true;
+                            msg.required = false;
+                            msg.removeAttribute('minlength');
+                            if (typeof presetMessage === 'string') msg.value = presetMessage;
+                        }
+                    } else {
+                        // Окно обратной связи: все поля видимы и с проверкой
+                        if (email) {
+                            email.style.display = '';
+                            email.required = true;
+                        }
+                        if (msg) {
+                            msg.readOnly = false;
+                            msg.required = true;
+                            msg.setAttribute('minlength', '10');
+                            // Restore draft (sessionStorage) if no preset provided
+                            var draft = readDraft();
+                            if (draft) {
+                                if (nameInput && typeof draft.name === 'string') nameInput.value = draft.name;
+                                if (phoneInput && typeof draft.phone === 'string') phoneInput.value = draft.phone;
+                                if (email && typeof draft.email === 'string') email.value = draft.email;
+                                if (typeof presetMessage === 'string') msg.value = presetMessage;
+                                else if (typeof draft.message === 'string') msg.value = draft.message;
+                            } else {
+                                if (typeof presetMessage === 'string') msg.value = presetMessage;
+                                else msg.value = '';
+                            }
+                        }
+                    }
+
+                    var title = modal.querySelector('.sp-modal__title');
+                    if (title) title.textContent = v === 'cart' ? 'Оформление заявки' : 'Обратная связь';
+                    var submitBtn = modal.querySelector('button.sp-primary');
+                    if (submitBtn) submitBtn.textContent = v === 'cart' ? 'Отправить заявку' : 'Отправить обращение';
+
+                    if (nameInput) setTimeout(function () { nameInput.focus(); }, 0);
+                }
+
+                function close() {
+                    modal.classList.remove('is-open');
+                    modal.setAttribute('aria-hidden', 'true');
+                    if (successFeedback) successFeedback.classList.remove('is-visible');
+                    if (successCart) successCart.classList.remove('is-visible');
+                }
+
+                closeBtn && closeBtn.addEventListener('click', close);
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal) close();
+                });
+
+                form && form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    if (!form) return;
+
+                    var phone = form.querySelector('[name="phone"]');
+                    if (phone) {
+                        var digits = phone.value.replace(/\D/g, '');
+                        if (digits.length < 10) {
+                            phone.focus();
+                            return;
+                        }
+                    }
+
+                    var v = modal.dataset.variant === 'cart' ? 'cart' : 'feedback';
+                    if (v === 'cart' && successCart) successCart.classList.add('is-visible');
+                    if (v !== 'cart' && successFeedback) successFeedback.classList.add('is-visible');
+                    if (v !== 'cart') clearDraft();
+                    setTimeout(function () {
+                        close();
+                        form.reset();
+                    }, 2000);
+                });
+
+                return { open: open, close: close };
+            }
+
+            function initBurgerMenu() {
+                var burger = document.querySelector('.sb-header-default__burger');
+                var menu = document.querySelector('.sb-header-default__menu');
+                if (!burger || !menu) return;
+
+                // Удаляем дубликат кнопки "Узнать подробности", чтобы не зависеть от zoom/масштаба
+                var duplicateBtn = document.querySelector('.sb-header-default__button_tablet-visible');
+                if (duplicateBtn && duplicateBtn.parentNode) {
+                    duplicateBtn.parentNode.removeChild(duplicateBtn);
+                }
+
+                burger.setAttribute('role', 'button');
+                burger.setAttribute('tabindex', '0');
+
+                function toggle() {
+                    var isOpen = !menu.classList.contains('sp-menu-open');
+                    menu.classList.toggle('sp-menu-open', isOpen);
+                    document.body.classList.toggle('sp-menu-opened', isOpen);
+                }
+
+                burger.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    toggle();
+                });
+                burger.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        toggle();
+                    }
+                });
+
+                var links = menu.querySelectorAll('a');
+                for (var i = 0; i < links.length; i++) {
+                    links[i].addEventListener('click', function () {
+                        menu.classList.remove('sp-menu-open');
+                        document.body.classList.remove('sp-menu-opened');
+                    });
+                }
+
+                var mq = window.matchMedia('(max-width: 700px)');
+                if (mq && mq.addEventListener) {
+                    mq.addEventListener('change', function () {
+                        if (!mq.matches) {
+                            menu.classList.remove('sp-menu-open');
+                            document.body.classList.remove('sp-menu-opened');
+                        }
+                    });
+                }
+
+                document.addEventListener('click', function (e) {
+                    if (!menu.classList.contains('sp-menu-open')) return;
+                    if (menu.contains(e.target)) return;
+                    if (burger.contains(e.target)) return;
+                    menu.classList.remove('sp-menu-open');
+                    document.body.classList.remove('sp-menu-opened');
+                });
+            }
+
+            function initFeedbackFab(modalApi) {
+                if (document.querySelector('.sp-feedback-fab')) return;
+                var fab = document.createElement('button');
+                fab.type = 'button';
+                fab.className = 'sp-feedback-fab';
+                fab.textContent = 'Обратная связь';
+                fab.id = 'sp-feedback-fab';
+                document.body.appendChild(fab);
+                fab.addEventListener('click', function () {
+                    if (modalApi && typeof modalApi.open === 'function') modalApi.open('', 'feedback');
+                });
+            }
+
+            function initHeaderContactButton(modalApi) {
+                var wrappers = document.querySelectorAll('.sb-header-default__wrapper');
+                for (var i = 0; i < wrappers.length; i++) {
+                    var wrapper = wrappers[i];
+                    if (!wrapper || wrapper.querySelector('.sp-header-contact-btn')) continue;
+
+                    var btn = document.createElement('a');
+                    btn.href = '#';
+                    btn.className = 'sb-header-default__button sb-button-secondary sb-button-type_bordered sp-header-contact-btn';
+                    btn.textContent = 'Связаться';
+                    btn.setAttribute('aria-label', 'Открыть форму быстрой связи');
+                    btn.addEventListener('click', function (e) {
+                        e.preventDefault();
+                        if (modalApi && typeof modalApi.open === 'function') modalApi.open('', 'feedback');
+                    });
+
+                    wrapper.prepend(btn);
+                }
+            }
+
+            function initContactsRedesign() {
+                var contactsSection = document.getElementById('rnatscu');
+                if (!contactsSection) return;
+                if (contactsSection.classList.contains('sp-contacts-redesign')) return;
+
+                contactsSection.classList.add('sp-contacts-redesign');
+                var container = contactsSection.querySelector('.s-contacts-map-outside-type-1__container');
+                if (!container) return;
+
+                var titleWrap = document.createElement('div');
+                titleWrap.className = 'sp-contacts-redesign__title-wrap';
+                titleWrap.innerHTML =
+                    '<h3 class="sp-contacts-redesign__title">СВЯЖИТЕСЬ С НАМИ</h3>';
+                contactsSection.insertBefore(titleWrap, container);
+
+                container.innerHTML =
+                    '<div class="sp-contact-form-card">' +
+                    '<h5>ОСТАЛИСЬ ВОПРОСЫ?</h5>' +
+                    '<p class="sp-contact-subtitle">ЗАПОЛНИТЕ ФОРМУ И МЫ СВЯЖЕМСЯ<br>С ВАМИ В БЛИЖАЙШЕЕ ВРЕМЯ</p>' +
+                    '<form class="sp-contact-form" id="sp-contact-form">' +
+                    '<input class="sp-input" name="name" type="text" placeholder="Имя" required />' +
+                    '<input class="sp-input" name="phone" type="tel" placeholder="Номер телефона" inputmode="tel" required />' +
+                    '<input class="sp-input" name="email" type="email" placeholder="Электронная почта" required />' +
+                    '<textarea class="sp-textarea" name="message" placeholder="Сообщение" minlength="10" required></textarea>' +
+                    '<button class="sp-primary" type="submit">ОТПРАВИТЬ</button>' +
+                    '<div class="sp-contact-form__status" id="sp-contact-form-status">Спасибо! Мы получили сообщение и скоро свяжемся с вами.</div>' +
+                    '</form>' +
+                    '</div>' +
+                    '<div class="sp-contact-grid-right">' +
+                    '<div class="sp-contact-map-card">' +
+                    '<iframe class="sp-contact-map-frame" src="https://yandex.ru/map-widget/v1/?ll=37.622504%2C55.753215&z=15&pt=37.622504,55.753215,pm2rdm" loading="lazy" title="Карта Москвы"></iframe>' +
+                    '</div>' +
+                    '<div class="sp-contact-card">' +
+                    '<h4>НАШИ КОНТАКТЫ</h4>' +
+                    '<p class="sp-contact-meta">8 (800) 800-31-31</p>' +
+                    '<p class="sp-contact-meta">Москва, ул. Сущевский Вал, д.9</p>' +
+                    '<p class="sp-contact-bonus">Бесплатная доставка по России от 3000 рублей</p>' +
+                    '</div>' +
+                    '</div>';
+
+                var form = container.querySelector('#sp-contact-form');
+                var status = container.querySelector('#sp-contact-form-status');
+                if (!form || !status) return;
+
+                // Autosave contact form draft (sessionStorage)
+                var draftKey = 'svetapower_contact_form_draft_v1';
+                function safeParse(raw) { try { return JSON.parse(raw); } catch (e) { return null; } }
+                function readDraft() {
+                    try {
+                        var raw = sessionStorage.getItem(draftKey);
+                        if (!raw) return null;
+                        var parsed = safeParse(raw);
+                        return parsed && typeof parsed === 'object' ? parsed : null;
+                    } catch (e) { return null; }
+                }
+                function writeDraft(obj) { try { sessionStorage.setItem(draftKey, JSON.stringify(obj || {})); } catch (e) {} }
+                function clearDraft() { try { sessionStorage.removeItem(draftKey); } catch (e) {} }
+
+                var draft = readDraft();
+                if (draft) {
+                    var nameEl = form.querySelector('[name="name"]');
+                    var phoneEl = form.querySelector('[name="phone"]');
+                    var emailEl = form.querySelector('[name="email"]');
+                    var msgEl = form.querySelector('[name="message"]');
+                    if (nameEl && typeof draft.name === 'string') nameEl.value = draft.name;
+                    if (phoneEl && typeof draft.phone === 'string') phoneEl.value = draft.phone;
+                    if (emailEl && typeof draft.email === 'string') emailEl.value = draft.email;
+                    if (msgEl && typeof draft.message === 'string') msgEl.value = draft.message;
+                }
+
+                form.addEventListener('input', function () {
+                    var nameEl = form.querySelector('[name="name"]');
+                    var phoneEl = form.querySelector('[name="phone"]');
+                    var emailEl = form.querySelector('[name="email"]');
+                    var msgEl = form.querySelector('[name="message"]');
+                    writeDraft({
+                        name: nameEl ? (nameEl.value || '') : '',
+                        phone: phoneEl ? (phoneEl.value || '') : '',
+                        email: emailEl ? (emailEl.value || '') : '',
+                        message: msgEl ? (msgEl.value || '') : ''
+                    });
+                });
+
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    var phone = form.querySelector('[name="phone"]');
+                    var msg = form.querySelector('[name="message"]');
+                    var digits = phone ? phone.value.replace(/\D/g, '') : '';
+                    if (digits.length < 10) {
+                        if (phone) phone.focus();
+                        return;
+                    }
+                    if (msg && (msg.value || '').trim().length < 10) {
+                        msg.focus();
+                        return;
+                    }
+                    status.classList.add('is-visible');
+                    setTimeout(function () {
+                        form.reset();
+                        clearDraft();
+                        status.classList.remove('is-visible');
+                    }, 2200);
+                });
+            }
+
+            // Init all modules
+            initBurgerMenu();
+            initReviewsSlider();
+            initContactsRedesign();
+
+            var modalApi = initModal();
+            window.spModalApi = modalApi;
+            initHeaderContactButton(modalApi);
+
+            if (window.location.search.indexOf('shot=contacts') !== -1) {
+                document.body.classList.add('sp-shot-contacts');
+                setTimeout(function () {
+                    var target = document.getElementById('rnatscu');
+                    if (target && target.scrollIntoView) {
+                        target.scrollIntoView({ behavior: 'auto', block: 'start' });
+                    }
+                }, 250);
+            }
+        })();
+    </script>
+
+    <!-- React 18 + Babel (JSX) -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script>
+      // React app without Babel/JSX (works in file://)
+      (function () {
+        const e = React.createElement;
+
+        // === Global notifications (Context API) ===
+        const NotificationsContext = React.createContext(null);
+
+        function NotificationsProvider(props) {
+          const children = props.children;
+          const [items, setItems] = React.useState([]);
+
+          const push = React.useCallback((text) => {
+            const id = String(Date.now()) + '_' + Math.random().toString(16).slice(2);
+            const next = { id, text: String(text || '') };
+            setItems((prev) => [next].concat(prev).slice(0, 5));
+            window.setTimeout(() => {
+              setItems((prev) => prev.filter((x) => x.id !== id));
+            }, 2500);
+          }, []);
+
+          const value = React.useMemo(() => ({ push }), [push]);
+
+          return e(
+            NotificationsContext.Provider,
+            { value },
+            children,
+            e(
+              'div',
+              {
+                style: {
+                  position: 'fixed',
+                  left: 18,
+                  bottom: 76,
+                  zIndex: 10000,
+                  display: 'grid',
+                  gap: 8,
+                  maxWidth: 'calc(100vw - 36px)'
+                }
+              },
+              items.map((t) =>
+                e(
+                  'div',
+                  {
+                    key: t.id,
+                    style: {
+                      background: '#111',
+                      color: '#fff',
+                      padding: '10px 12px',
+                      borderRadius: 12,
+                      boxShadow: '0 12px 30px rgba(0,0,0,0.18)',
+                      fontWeight: 700,
+                      fontSize: 13,
+                      opacity: 0.96
+                    }
+                  },
+                  t.text
+                )
+              )
+            )
+          );
+        }
+
+        function useNotifications() {
+          const ctx = React.useContext(NotificationsContext);
+          if (!ctx) throw new Error('NotificationsContext missing');
+          return ctx;
+        }
+
+        const PRODUCTS = [
+          { id: 'mramor', name: 'Мрамор', category: 'Classic', price: 1990, rating: 4.8, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/da57cbf2-f749-4da2-9bd4-3fa2b83a2c4e/da57cbf2-f749-4da2-9bd4-3fa2b83a2c4e-14737522.jpeg' },
+          { id: 'tok-po-derevu', name: 'Ток по дереву', category: 'Nature', price: 2290, rating: 4.9, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/a46c18c0-5b53-4473-8371-250e2c9e170d/a46c18c0-5b53-4473-8371-250e2c9e170d-14737521.jpeg' },
+          { id: 'lunnui-potok', name: 'Лунный поток', category: 'Sky', price: 1790, rating: 4.7, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/f3d3d5bc-0d60-4bcf-984a-ba1039b317bc/f3d3d5bc-0d60-4bcf-984a-ba1039b317bc-14737520.jpeg' },
+          { id: 'pena', name: 'Пена', category: 'Ocean', price: 1490, rating: 4.5, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/d2776161-8537-4613-a189-38f405f8349f/d2776161-8537-4613-a189-38f405f8349f-14737518.jpeg' },
+          { id: 'skorostnoi-zver', name: 'Скоростной зверь', category: 'Power', price: 2590, rating: 4.9, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/b28d5a46-d3dd-4a81-b201-7d8caea9fd7e/b28d5a46-d3dd-4a81-b201-7d8caea9fd7e-14737519.jpeg' },
+          { id: 'iskra', name: 'Искра', category: 'Power', price: 1690, rating: 4.6, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/b28d5a46-d3dd-4a81-b201-7d8caea9fd7e/b28d5a46-d3dd-4a81-b201-7d8caea9fd7e-14737519.jpeg' },
+          { id: 'grom', name: 'Гром', category: 'Power', price: 2890, rating: 4.9, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/a46c18c0-5b53-4473-8371-250e2c9e170d/a46c18c0-5b53-4473-8371-250e2c9e170d-14737521.jpeg' },
+          { id: 'sever', name: 'Северное сияние', category: 'Sky', price: 2390, rating: 4.8, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/f3d3d5bc-0d60-4bcf-984a-ba1039b317bc/f3d3d5bc-0d60-4bcf-984a-ba1039b317bc-14737520.jpeg' },
+          { id: 'les', name: 'Лесная тень', category: 'Nature', price: 1890, rating: 4.4, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/da57cbf2-f749-4da2-9bd4-3fa2b83a2c4e/da57cbf2-f749-4da2-9bd4-3fa2b83a2c4e-14737522.jpeg' },
+          { id: 'volna', name: 'Глубокая волна', category: 'Ocean', price: 2090, rating: 4.7, image: 'https://90f1661d-2ff4-4f29-b07c-0e47453ca691.selstorage.ru/site1082100/d2776161-8537-4613-a189-38f405f8349f/d2776161-8537-4613-a189-38f405f8349f-14737518.jpeg' }
+        ];
+
+        const CartContext = React.createContext(null);
+
+        function cartReducer(state, action) {
+          switch (action.type) {
+            case 'add': {
+              const existing = state.items.find(i => i.id === action.payload.id);
+              if (existing) {
+                return {
+                  ...state,
+                  items: state.items.map(i => (i.id === action.payload.id ? { ...i, quantity: i.quantity + 1 } : i))
+                };
+              }
+              return { ...state, items: [...state.items, { ...action.payload, quantity: 1 }] };
+            }
+            case 'remove':
+              return { ...state, items: state.items.filter(i => i.id !== action.payload.id) };
+            case 'increase':
+              return { ...state, items: state.items.map(i => (i.id === action.payload.id ? { ...i, quantity: i.quantity + 1 } : i)) };
+            case 'decrease': {
+              const next = state.items
+                .map(i => (i.id === action.payload.id ? { ...i, quantity: i.quantity - 1 } : i))
+                .filter(i => i.quantity > 0);
+              return { ...state, items: next };
+            }
+            case 'clear':
+              return { ...state, items: [] };
+            default:
+              return state;
+          }
+        }
+
+        function loadCartItems() {
+          try {
+            const raw = localStorage.getItem('svetapower_cart_v1');
+            if (!raw) return [];
+            const parsed = JSON.parse(raw);
+            return Array.isArray(parsed) ? parsed : [];
+          } catch (err) {
+            return [];
+          }
+        }
+
+        function formatPrice(amount) {
+          try {
+            return new Intl.NumberFormat('ru-RU').format(amount) + ' ₽';
+          } catch (err) {
+            return String(amount) + ' ₽';
+          }
+        }
+
+        function CartProvider(props) {
+          const children = props.children;
+          const [state, dispatch] = React.useReducer(cartReducer, { items: [] }, (init) => ({ ...init, items: loadCartItems() }));
+
+          React.useEffect(() => {
+            try {
+              localStorage.setItem('svetapower_cart_v1', JSON.stringify(state.items));
+            } catch (err) {}
+          }, [state.items]);
+
+          return e(CartContext.Provider, { value: { state, dispatch } }, children);
+        }
+
+        function useCart() {
+          const ctx = React.useContext(CartContext);
+          if (!ctx) throw new Error('CartContext missing');
+          return ctx;
+        }
+
+        const CategoryButton = React.memo(function CategoryButton({ isActive, label, value, onSelect }) {
+          const onClick = React.useCallback(() => onSelect(value), [onSelect, value]);
+          return e(
+            'button',
+            {
+              type: 'button',
+              onClick,
+              style: {
+                padding: '10px 16px',
+                borderRadius: '999px',
+                border: '1px solid rgba(0,0,0,0.18)',
+                background: isActive ? '#1f2a1f' : '#fff',
+                color: isActive ? '#fff' : '#111',
+                cursor: 'pointer',
+                fontWeight: 800,
+                fontSize: 14
+              }
+            },
+            label
+          );
+        });
+
+        const ProductCard = React.memo(function ProductCard({ product, onViewed }) {
+          const { dispatch } = useCart();
+          const { push } = useNotifications();
+          const onAdd = React.useCallback(() => {
+            dispatch({ type: 'add', payload: { id: product.id, name: product.name, price: product.price } });
+            push(`Добавлено в корзину: ${product.name}`);
+            if (onViewed) onViewed(product.id);
+          }, [dispatch, product.id, product.name, product.price, push]);
+
+          const onCardClick = React.useCallback(() => {
+            if (onViewed) onViewed(product.id);
+          }, [onViewed, product.id]);
+
+          return e(
+            'div',
+            { className: 's-advantages-blocks-type-5__col sb-col_lg-4 sb-col_md-4 sb-col_sm-6 sb-col_xs-12', onClick: onCardClick, style: { cursor: 'pointer' } },
+            e(
+              'div',
+              { className: 's-advantages-blocks-type-5__wrapper sb-text-white' },
+              e(
+                'div',
+                { className: 'sb-background-image sb-background', style: { backgroundImage: `url(${product.image})` } },
+                e('div', { className: 'sb-background-overlay', style: { opacity: 0.4 } })
+              ),
+              e(
+                'div',
+                { className: 's-advantages-blocks-type-5__content sb-m-clear-bottom' },
+                e(
+                  'div',
+                  { className: 's-advantages-blocks-type-5__text sb-m-13-bottom' },
+                  e('h5', { className: 'sb-font-h5 sb-font-title sb-m-21-bottom', style: { textAlign: 'left' } }, product.name),
+                  e(
+                    'div',
+                    { className: 'sb-font-p3', style: { textAlign: 'left' } },
+                    '• 2 порта',
+                    e('br'),
+                    '• Ёмкость 10000 mAh',
+                    e('br'),
+                    '• Поддержка быстрой зарядки'
+                  )
+                ),
+                e(
+                  'button',
+                  {
+                    className: 'sb-button-primary sb-button-primary_white s-advantages-blocks-type-5__button',
+                    onClick: function (ev) { ev.preventDefault(); ev.stopPropagation(); onAdd(); },
+                    style: { backgroundColor: 'white' }
+                  },
+                  'Добавить в корзину'
+                )
+              )
+            )
+          );
+        });
+
+        function Catalog() {
+          const RECENT_KEY = 'svetapower_recent_viewed_v1'; // localStorage
+          const VIEWS_SESSION_KEY = 'svetapower_views_count_v1'; // sessionStorage
+          const MAX_RECENT = 6;
+
+          const [query, setQuery] = React.useState('');
+          const [sort, setSort] = React.useState('name_asc');
+          const [category, setCategory] = React.useState('all');
+          const [recentIds, setRecentIds] = React.useState(() => {
+            try {
+              const raw = localStorage.getItem(RECENT_KEY);
+              const parsed = raw ? JSON.parse(raw) : null;
+              return Array.isArray(parsed) ? parsed : [];
+            } catch (e) {
+              return [];
+            }
+          });
+          const [sessionViews, setSessionViews] = React.useState(() => {
+            try {
+              const raw = sessionStorage.getItem(VIEWS_SESSION_KEY);
+              const n = raw ? parseInt(raw, 10) : 0;
+              return Number.isFinite(n) ? n : 0;
+            } catch (e) {
+              return 0;
+            }
+          });
+
+          const categories = React.useMemo(() => {
+            const set = new Set(PRODUCTS.map(p => p.category).filter(Boolean));
+            return ['all', ...Array.from(set).sort((a, b) => a.localeCompare(b, 'ru'))];
+          }, []);
+
+          const list = React.useMemo(() => {
+            let res = PRODUCTS.slice();
+            if (category !== 'all') res = res.filter(p => p.category === category);
+            if (query) {
+              const q = query.toLowerCase();
+              res = res.filter(p => p.name.toLowerCase().includes(q));
+            }
+            res.sort((a, b) => {
+              if (sort === 'name_asc') return a.name.localeCompare(b.name, 'ru');
+              if (sort === 'price_asc') return a.price - b.price;
+              if (sort === 'price_desc') return b.price - a.price;
+              if (sort === 'rating_desc') return b.rating - a.rating;
+              return 0;
+            });
+            return res;
+          }, [query, sort, category]);
+
+          const onQuery = React.useCallback((ev) => setQuery(ev.target.value), []);
+          const onSort = React.useCallback((ev) => setSort(ev.target.value), []);
+          const onSelectCategory = React.useCallback((v) => setCategory(v), []);
+
+          const trackViewed = React.useCallback((productId) => {
+            if (!productId) return;
+            setRecentIds((prev) => {
+              const next = [productId].concat(prev.filter((x) => x !== productId)).slice(0, MAX_RECENT);
+              try { localStorage.setItem(RECENT_KEY, JSON.stringify(next)); } catch (e) {}
+              return next;
+            });
+            setSessionViews((prev) => {
+              const next = (prev || 0) + 1;
+              try { sessionStorage.setItem(VIEWS_SESSION_KEY, String(next)); } catch (e) {}
+              return next;
+            });
+          }, []);
+
+          const recentProducts = React.useMemo(() => {
+            const map = new Map(PRODUCTS.map((p) => [p.id, p]));
+            return recentIds.map((id) => map.get(id)).filter(Boolean);
+          }, [recentIds]);
+
+          const clearRecent = React.useCallback(() => {
+            try { localStorage.removeItem(RECENT_KEY); } catch (e) {}
+            setRecentIds([]);
+          }, []);
+
+          return e(
+            'section',
+            { id: 'ntcdeoa', className: 's-advantages-blocks-type-5 s-advantages-blocks-type-5_with-image sb-text-dark sb-padding-top_l sb-padding-bottom_l' },
+            e(
+              'div',
+              { className: 'sb-container sb-m-clear-bottom' },
+              e(
+                'div',
+                { className: 's-advantages-blocks-type-5__controls' },
+                e(
+                  'div',
+                  { style: { display: 'flex', flexWrap: 'wrap', gap: '8px', margin: '0 0 12px 0' } },
+                  categories.map((cat) =>
+                    e(CategoryButton, {
+                      key: cat,
+                      isActive: category === cat,
+                      label: cat === 'all' ? 'Все' : cat,
+                      value: cat,
+                      onSelect: onSelectCategory
+                    })
+                  )
+                ),
+                e('input', {
+                  type: 'text',
+                  placeholder: 'Поиск по названию...',
+                  value: query,
+                  onChange: onQuery,
+                  style: { padding: '8px', margin: '0 10px 10px 0', borderRadius: '8px', border: '1px solid #ccc' }
+                }),
+                e(
+                  'select',
+                  { value: sort, onChange: onSort, style: { padding: '8px', margin: '0 10px 10px 0', borderRadius: '8px', border: '1px solid #ccc' } },
+                  e('option', { value: 'name_asc' }, 'По названию (А→Я)'),
+                  e('option', { value: 'price_asc' }, 'По цене (дешевле)'),
+                  e('option', { value: 'price_desc' }, 'По цене (дороже)'),
+                  e('option', { value: 'rating_desc' }, 'По рейтингу')
+                )
+              ),
+              e(
+                'div',
+                { className: 's-advantages-blocks-type-5__list' },
+                e('div', { className: 'sb-row-square' }, list.map((p) => e(ProductCard, { key: p.id, product: p, onViewed: trackViewed })))
+              ),
+              e(
+                'section',
+                {
+                  style: {
+                    marginTop: 28,
+                    padding: '26px 0 10px',
+                    background: '#f4f4f4',
+                    borderRadius: 18
+                  }
+                },
+                e(
+                  'div',
+                  { style: { padding: '0 10px' } },
+                  e('h3', { className: 'sb-font-h3 sb-font-title', style: { margin: 0, textAlign: 'center' } }, 'Недавно просмотренные'),
+                  e(
+                    'div',
+                    { style: { marginTop: 10, textAlign: 'center', color: 'rgba(0,0,0,0.6)', fontWeight: 700 } },
+                    `За эту сессию просмотрено товаров: ${sessionViews}`
+                  ),
+                  recentProducts.length
+                    ? e(
+                        React.Fragment,
+                        null,
+                        e(
+                          'div',
+                          { style: { marginTop: 18 } },
+                          e(
+                            'div',
+                            { className: 'sb-row-square' },
+                            recentProducts.map((p) => e(ProductCard, { key: 'recent_' + p.id, product: p, onViewed: trackViewed }))
+                          )
+                        ),
+                        e(
+                          'div',
+                          { style: { marginTop: 10, display: 'flex', justifyContent: 'center' } },
+                          e(
+                            'button',
+                            {
+                              type: 'button',
+                              onClick: clearRecent,
+                              style: {
+                                border: '1px solid rgba(0,0,0,0.14)',
+                                background: '#fff',
+                                color: 'rgba(0,0,0,0.7)',
+                                borderRadius: 999,
+                                padding: '8px 14px',
+                                fontWeight: 700,
+                                cursor: 'pointer'
+                              }
+                            },
+                            'Очистить историю'
+                          )
+                        )
+                      )
+                    : e(
+                        'div',
+                        { style: { marginTop: 14, textAlign: 'center', color: 'rgba(0,0,0,0.55)', fontWeight: 700 } },
+                        'Откройте любую карточку товара — здесь появятся недавно просмотренные.'
+                      )
+                )
+              )
+            )
+          );
+        }
+
+        function Cart() {
+          const { state, dispatch } = useCart();
+          const { push } = useNotifications();
+          const [isOpen, setIsOpen] = React.useState(false);
+
+          const total = React.useMemo(() => state.items.reduce((sum, i) => sum + i.price * i.quantity, 0), [state.items]);
+          const count = React.useMemo(() => state.items.reduce((sum, i) => sum + i.quantity, 0), [state.items]);
+
+          React.useEffect(() => {
+            if (!isOpen) return;
+            const prev = document.body.style.overflow;
+            document.body.style.overflow = 'hidden';
+            return () => {
+              document.body.style.overflow = prev || '';
+            };
+          }, [isOpen]);
+
+          const onClear = React.useCallback(() => {
+            dispatch({ type: 'clear' });
+            push('Корзина очищена');
+          }, [dispatch, push]);
+          const onCheckout = React.useCallback(() => {
+            const lines = state.items.map(i => `${i.name} x${i.quantity}`);
+            const preset = `Товары: ${lines.join(', ') || 'пусто'}`;
+            setIsOpen(false);
+            if (window.spModalApi && typeof window.spModalApi.open === 'function') {
+              window.spModalApi.open(preset, 'cart');
+              push('Открыта форма оформления заявки');
+              return;
+            }
+            alert(preset);
+          }, [state.items, push]);
+
+          return e(
+            React.Fragment,
+            null,
+            e(
+              'button',
+              {
+                className: 'sp-cart-fab',
+                onClick: () => setIsOpen(true),
+                style: {
+                  position: 'fixed',
+                  left: '18px',
+                  bottom: '18px',
+                  zIndex: 9998,
+                  border: '1px solid rgba(0,0,0,0.12)',
+                  background: '#fff',
+                  padding: '10px 14px',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '10px',
+                  boxShadow: '0 12px 30px rgba(0,0,0,0.12)'
+                }
+              },
+              e('span', { style: { fontWeight: 900 } }, 'Корзина'),
+              e(
+                'span',
+                {
+                  className: 'sp-cart-fab__count',
+                  style: {
+                    minWidth: '26px',
+                    height: '22px',
+                    borderRadius: '999px',
+                    background: '#1f2a1f',
+                    color: '#fff',
+                    fontSize: '13px',
+                    fontWeight: 700,
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    padding: '0 8px'
+                  }
+                },
+                String(count)
+              )
+            ),
+            isOpen
+              ? e(
+                  'aside',
+                  {
+                    className: 'sp-cart-drawer',
+                    style: {
+                      position: 'fixed',
+                      top: 0,
+                      right: 0,
+                      width: '420px',
+                      maxWidth: 'calc(100vw - 20px)',
+                      height: '100vh',
+                      background: '#fff',
+                      zIndex: 9999,
+                      boxShadow: '-18px 0 50px rgba(0,0,0,0.22)',
+                      display: 'flex',
+                      flexDirection: 'column'
+                    }
+                  },
+                  e(
+                    'div',
+                    {
+                      className: 'sp-cart-drawer__header',
+                      style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '14px 16px', borderBottom: '1px solid rgba(0,0,0,0.08)' }
+                    },
+                    e('div', { className: 'sp-cart-drawer__title', style: { fontSize: '18px', fontWeight: 800 } }, 'Корзина'),
+                    e('button', { className: 'sp-cart-drawer__close', onClick: () => setIsOpen(false), style: { border: 0, background: 'transparent', fontSize: '22px', cursor: 'pointer' } }, '×')
+                  ),
+                  e(
+                    'div',
+                    { className: 'sp-cart-drawer__items', style: { padding: '14px 16px', overflow: 'auto', flex: 1 } },
+                    state.items.length === 0
+                      ? e('div', { className: 'sp-cart-empty', style: { color: 'rgba(0,0,0,0.6)', textAlign: 'center', padding: '28px 12px', fontWeight: 600 } }, 'Корзина пустая. Выберите товары.')
+                      : state.items.map((item) =>
+                          e(
+                            'div',
+                            { key: item.id, className: 'sp-cart-item', style: { border: '1px solid rgba(0,0,0,0.1)', borderRadius: '14px', padding: '12px 12px', display: 'grid', gridTemplateColumns: '1fr auto', gap: '10px', marginBottom: '10px' } },
+                            e(
+                              'div',
+                              null,
+                              e('div', { className: 'sp-cart-item__name', style: { fontWeight: 800, marginBottom: '6px', textAlign: 'left' } }, item.name),
+                              e(
+                                'div',
+                                { className: 'sp-qty', style: { display: 'flex', alignItems: 'center', gap: '8px' } },
+                                e('button', { className: 'sp-qty__btn sp-qty__minus', onClick: () => dispatch({ type: 'decrease', payload: { id: item.id } }), style: { width: '34px', height: '34px', borderRadius: '10px', border: '1px solid rgba(0,0,0,0.12)', background: '#fff', cursor: 'pointer', fontSize: '18px', lineHeight: 1 } }, '−'),
+                                e('div', { className: 'sp-qty__val', style: { minWidth: '30px', textAlign: 'center', fontWeight: 800 } }, String(item.quantity)),
+                                e('button', { className: 'sp-qty__btn sp-qty__plus', onClick: () => dispatch({ type: 'increase', payload: { id: item.id } }), style: { width: '34px', height: '34px', borderRadius: '10px', border: '1px solid rgba(0,0,0,0.12)', background: '#fff', cursor: 'pointer', fontSize: '18px', lineHeight: 1 } }, '+')
+                              )
+                            ),
+                            e(
+                              'div',
+                              { className: 'sp-cart-item__right', style: { display: 'flex', flexDirection: 'column', alignItems: 'flex-end', justifyContent: 'space-between', gap: '8px' } },
+                              e('div', { className: 'sp-cart-item__sum', style: { fontWeight: 900 } }, formatPrice(item.price * item.quantity)),
+                              e('button', { className: 'sp-cart-item__remove', onClick: () => dispatch({ type: 'remove', payload: { id: item.id } }), style: { border: 0, background: 'transparent', color: 'rgba(0,0,0,0.55)', cursor: 'pointer', textDecoration: 'underline', padding: 0, fontWeight: 600 } }, 'Удалить')
+                            )
+                          )
+                        )
+                  ),
+                  e(
+                    'div',
+                    { className: 'sp-cart-drawer__footer', style: { borderTop: '1px solid rgba(0,0,0,0.08)', padding: '14px 16px' } },
+                    e(
+                      'div',
+                      { className: 'sp-cart-total', style: { display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', fontWeight: 900, marginBottom: '12px' } },
+                      e('span', null, 'Итого'),
+                      e('span', null, formatPrice(total))
+                    ),
+                    e('button', { type: 'button', onClick: onClear, style: { width: '100%', marginBottom: '10px', border: '1px solid rgba(0,0,0,0.18)', background: '#fff', color: '#111', borderRadius: '12px', padding: '10px 14px', fontWeight: 700, cursor: 'pointer' } }, 'Очистить корзину'),
+                    e('button', { className: 'sp-primary', onClick: onCheckout, style: { width: '100%', border: 0, background: '#1f2a1f', color: '#fff', borderRadius: '12px', padding: '12px 14px', fontWeight: 700, cursor: 'pointer' } }, 'Оформить заявку')
+                  )
+                )
+              : null
+          );
+        }
+
+        function App() {
+          return e(NotificationsProvider, null, e(CartProvider, null, e(Catalog, null), e(Cart, null)));
+        }
+
+        window.initCatalog = function () {
+          const rootEl = document.getElementById('catalog-root');
+          if (!rootEl) return;
+          rootEl.textContent = '';
+          const root = ReactDOM.createRoot ? ReactDOM.createRoot(rootEl) : null;
+          if (root) root.render(e(App, null));
+          else ReactDOM.render(e(App, null), rootEl);
+        };
+      })();
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.initCatalog) window.initCatalog();
+        });
+    </script>
+
+</body>
+</html>

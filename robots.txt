@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Sitemap (замените домен на реальный при публикации)
+Sitemap: https://example.com/sitemap.xml
+
